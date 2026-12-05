@@ -1,0 +1,5 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# FlowState HFT — runtime dependencies (Python 3.11+)
+numpy>=1.26,<3.0
+pandas>=2.1
+websockets>=12.0
